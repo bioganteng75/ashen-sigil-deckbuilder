@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Sigil — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="sigil">&#10022;</span> ASHEN SIGIL</div>
+    <div id="runstats"></div>
+    <div class="topbtns">
+      <button id="btn-deck" class="ghost">Deck</button>
+      <button id="btn-help" class="ghost">How to play</button>
+      <button id="btn-new" class="ghost">New run</button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <footer id="hintbar"></footer>
+</div>
+<div id="overlay" class="hidden"></div>
+<div id="floaters"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

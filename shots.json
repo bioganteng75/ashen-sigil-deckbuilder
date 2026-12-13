@@ -1,0 +1,1 @@
+{"shots":[{"name":"1-combat","url":"game/index.html?shot=combat","waitFor":"__shotReady"},{"name":"2-map","url":"game/index.html?shot=map","waitFor":"__shotReady"},{"name":"3-boss","url":"game/index.html?shot=boss","waitFor":"__shotReady"},{"name":"4-title","url":"game/index.html?shot=title","waitFor":"__shotReady"}]}
